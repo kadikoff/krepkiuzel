@@ -27,7 +27,9 @@
         </div>
         <div class="product__info">
           <h3 class="product__title">${escape(name)}</h3>
-          <p class="product__price">${formatPrice(p.price)}</p>
+          <p class="product__price">${p.oldPrice
+            ? `<span class="product__price-sale">${formatPrice(p.price)}</span> <s class="product__price-old" aria-label="Старая цена">${formatPrice(p.oldPrice)}</s>`
+            : formatPrice(p.price)}</p>
         </div>
         <button class="btn btn--block product__btn" type="button" data-want="${escape(name)}">
           ${sold ? 'Сошьём ещё — написать' : '+ Хочу себе'}

@@ -56,3 +56,7 @@
 .product.is-sold .product__media img { filter: grayscale(.5); opacity: .7; }
 .product.is-sold .product__btn { border-color: var(--c-line); }
 .product.is-sold .product__btn:hover { border-color: var(--c-ink); }
+
+/* Скидка: сначала новая цена красным, справа старая зачёркнутая. Размер тот же, что у цены */
+.product__price-old { margin-left: 6px; text-decoration-thickness: 1px; }
+.product__price-sale { color: var(--c-sale); }
