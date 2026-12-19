@@ -82,7 +82,7 @@
 }
 .is-menu-open .mobile-menu { opacity: 1; visibility: visible; }
 .mobile-menu nav { display: flex; flex-direction: column; gap: 6px; }
-.mobile-menu nav a { font-family: var(--f-serif); font-size: 44px; font-weight: 300; letter-spacing: -.03em; line-height: 1.15; }
+.mobile-menu nav a { font-family: var(--f-serif); font-size: 44px; font-weight: 400; letter-spacing: -.03em; line-height: 1.15; }
 .mobile-menu__foot { display: flex; flex-direction: column; gap: 14px; font-size: 14px; }
 
 @media (max-width: 1100px) {

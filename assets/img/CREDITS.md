@@ -8,7 +8,6 @@
 | hero/photo-1200.webp, hero/photo-2400.webp | первый экран, фото со старого сайта (mtgileadsewingmachinerepair.com, оттуда — Unsplash через Wix) | https://static.wixstatic.com/media/nsplsh_8054d501b1f94076a9821cba6eb37927~mv2.jpg |
 | hero/singer.webp (запасное, не используется) | docs/_original/hero_singer_kanat.png (прислал заказчик, PNG с прозрачным фоном) | — |
 | hero/mashina.webp (запасное, не используется) | docs/_original/hero_shveynaya_mashina.jpg (первое фото со старого сайта на Tilda) | https://unsplash.com/photos/photo-1626274890657 |
-| inline/pryazha.webp | docs/photo_shnur/07_tekstury_i_process/05.jpg | https://unsplash.com/photos/a-close-up-view-of-a-woven-material-1-AxvO21IeI |
 | materials/cotton.webp | docs/photo_shnur/07_tekstury_i_process/07.jpg | https://unsplash.com/photos/coiled-white-fiber-mooring-rope-jyj9MzkLmtE |
 | materials/braid.webp | docs/photo_shnur/07_tekstury_i_process/09.jpg | https://unsplash.com/photos/a-close-up-of-a-grey-elephant-Nw3jRMNZXkM |
 | materials/jute.webp | docs/photo_shnur/podborka_3_pixabay/01_tekstura_shnur.jpg | https://pixabay.com/photos/ropes-2091467/ |
@@ -22,7 +21,6 @@
 | cats/kids.webp | docs/photo_shnur/podborka_2_pexels/06_detskaya/04.jpg | https://www.pexels.com/photo/4964273/ |
 | cats/pets.webp | docs/photo_shnur/podborka_2_pexels/07_lezhanki_dlya_zhivotnyh/06.jpg | https://www.pexels.com/photo/36885110/ |
 | workshop/1.webp | docs/photo_shnur/podborka_2_pexels/08_dekor_makrame_panno/08.jpg | https://www.pexels.com/photo/5467459/ |
-| workshop/2.webp | docs/photo_shnur/07_tekstury_i_process/08.jpg | https://unsplash.com/photos/a-pair-of-scissors-a-rope-and-a-pair-of-scissors-are-on-a-T3_zHTuc904 |
 | workshop/3.webp | docs/photo_shnur/07_tekstury_i_process/04.jpg | https://unsplash.com/photos/brown-woven-basket-on-blue-plastic-container-eJu5eU-3g8A |
 | workshop/4.webp | docs/photo_shnur/podborka_2_pexels/08_dekor_makrame_panno/01.jpg | https://www.pexels.com/photo/10543495/ |
 | workshop/master.webp | docs/photo_shnur/podborka_2_pexels/02_korziny_hranenie/04.jpg | https://www.pexels.com/photo/9413657/ |

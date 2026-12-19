@@ -5,7 +5,7 @@
 .contact__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px var(--gap); align-items: start; }
 
 .contact__list { display: grid; gap: 20px; margin: 48px 0 32px; }
-.contact__list dd { font-family: var(--f-serif); font-size: 24px; line-height: 1.2; margin-top: 4px; }
+.contact__list dd { margin-top: 4px; font-family: var(--f-sans); font-size: 18px; font-weight: 500; line-height: 1.3; letter-spacing: 0; }
 .contact__list a { padding-bottom: 3px; }   /* линия при наведении — components/buttons.css */
 
 .socials { display: flex; gap: 10px; }

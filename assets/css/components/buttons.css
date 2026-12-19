@@ -113,3 +113,4 @@
   clip-path: inset(0);
   transition: clip-path 0s .5s;   /* подменяет ::after, когда тот дорисовался */
 }
+.lead .link-arrow { font-size: inherit; }

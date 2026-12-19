@@ -225,18 +225,24 @@
 
 <!-- ============================== 5. МАСТЕРСКАЯ ============================== -->
 <section class="workshop section" id="workshop">
-  <div class="container section-head">
-    <h2 class="h1 workshop__title" data-reveal>Шнур. Иголка. <span class="inline-ph ph has-img"><img class="ph-img" src="assets/img/inline/pryazha.webp" alt=""></span> Руки.</h2>
-    <p class="lead" data-reveal>Мастерская на&nbsp;Ткацкой улице: здесь сматываем, шьём, примеряем и&nbsp;упаковываем. Приходите посмотреть&nbsp;— по&nbsp;субботам открыты для гостей.</p>
-  </div>
-
-  <div class="rail" data-rail>
-    <div class="rail__track workshop__track" data-rail-track>
-      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/1.webp" alt="Руки держат бобины шнура" width="900" height="1200" loading="lazy"></span><figcaption>Подбираем шнур</figcaption></figure>
-      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/2.webp" alt="Моток шнура, ножницы и сантиметр" width="900" height="1200" loading="lazy"></span><figcaption>Меряем и&nbsp;кроим</figcaption></figure>
-      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/3.webp" alt="Стопка готовых корзин" width="900" height="1200" loading="lazy"></span><figcaption>Шьём виток за&nbsp;витком</figcaption></figure>
-      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/4.webp" alt="Охапка хлопкового шнура" width="900" height="1200" loading="lazy"></span><figcaption>Проверяем каждую вещь</figcaption></figure>
+  <!-- Текст о мастерской залипает слева; три фото, под каждым крупное слово -->
+  <div class="craft">
+    <div class="craft__intro">
+      <p class="lead">Мастерская на&nbsp;Ткацкой улице: здесь сматываем, шьём, примеряем и&nbsp;упаковываем. Приходите посмотреть&nbsp;— по&nbsp;субботам открыты для гостей.</p>
+      <p class="craft__addr">Москва, Ткацкая ул., 17</p>
     </div>
+      <figure class="craft__item" data-reveal>
+        <span class="craft__media"><img src="assets/img/workshop/1.webp" alt="Руки держат бобины шнура" width="900" height="1200" loading="lazy"></span>
+        <figcaption><span class="craft__word">Шнур</span><span class="craft__note">Хлопок и&nbsp;джут от&nbsp;проверенных фабрик, каждую бобину проверяем на&nbsp;прочность</span></figcaption>
+      </figure>
+      <figure class="craft__item" data-reveal>
+        <span class="craft__media"><img src="assets/img/workshop/3.webp" alt="Стопка корзин, сшитых виток за витком" width="900" height="1200" loading="lazy"></span>
+        <figcaption><span class="craft__word">Иголка</span><span class="craft__note">Шьём на&nbsp;двух машинках виток за&nbsp;витком, без клея и&nbsp;каркаса</span></figcaption>
+      </figure>
+      <figure class="craft__item" data-reveal>
+        <span class="craft__media"><img src="assets/img/workshop/4.webp" alt="Охапка хлопкового шнура в руках" width="900" height="1200" loading="lazy"></span>
+        <figcaption><span class="craft__word">Руки</span><span class="craft__note">Каждую вещь проверяем, примеряем и&nbsp;упаковываем вручную</span></figcaption>
+      </figure>
   </div>
 
   <div class="workshop__split">
@@ -244,7 +250,7 @@
       <img src="assets/img/workshop/master.webp" alt="Светлана за работой" width="1200" height="1600" loading="lazy">
     </figure>
     <div class="workshop__about">
-      <blockquote class="h2 workshop__quote">«Я&nbsp;шью так, как шила бы&nbsp;себе: если виток лёг криво&nbsp;— распарываю и&nbsp;переделываю».</blockquote>
+      <blockquote class="h1 workshop__quote">«Я&nbsp;шью так, как шила бы&nbsp;себе: если виток лёг криво&nbsp;— распарываю и&nbsp;переделываю».</blockquote>
       <p class="workshop__author">Светлана Орлова, основательница мастерской</p>
       <ul class="facts">
         <li><b class="facts__num">2019</b><span>открыли мастерскую</span></li>
@@ -257,9 +263,9 @@
 </section>
 
 <!-- ============================== 6. КАК ЗАКАЗАТЬ ============================== -->
-<section class="steps section" id="order">
-  <div class="container">
-    <div class="section-head">
+<section class="steps section section--ruled" id="order">
+  <div class="container steps__grid">
+    <div class="steps__head">
       <h2 class="h1" data-reveal>Как заказать</h2>
       <p class="lead" data-reveal>Без корзины и&nbsp;регистрации: пишете нам&nbsp;— мы&nbsp;всё оформляем сами.</p>
     </div>
@@ -285,14 +291,14 @@
 </section>
 
 <!-- ============================== 7. ОТЗЫВЫ ============================== -->
-<section class="reviews section" id="reviews">
+<section class="reviews section section--ruled" id="reviews">
   <div class="container">
     <div class="section-head">
       <h2 class="h1" data-reveal>Что говорят о&nbsp;наших вещах</h2>
+      <p class="reviews__score" data-reveal><b>4,9</b><span>из&nbsp;5 · 128 отзывов<br>в&nbsp;Telegram и&nbsp;на&nbsp;Яндекс Картах</span></p>
     </div>
 
     <div class="reviews__list">
-      <p class="reviews__score" data-reveal><b>4,9</b><span>из&nbsp;5 · 128 отзывов<br>в&nbsp;Telegram и&nbsp;на&nbsp;Яндекс Картах</span></p>
       <figure class="review" data-reveal>
         <p class="review__stars" aria-label="5 из 5">★★★★★</p>
         <blockquote class="review__text">Заказывала салфетки под тарелки&nbsp;— всё аккуратно, упаковано в&nbsp;коробку с&nbsp;узлом. Витки ровные, шнур мягкий и&nbsp;не&nbsp;колется.</blockquote>
@@ -308,15 +314,20 @@
         <blockquote class="review__text">Корзина для игрушек стоит в&nbsp;детской уже полгода и&nbsp;держит форму. Единственное&nbsp;— ждала доставку на&nbsp;день дольше.</blockquote>
         <figcaption class="review__author"><b>Ирина</b><span>корзина «Тихий час» · 26 февраля</span></figcaption>
       </figure>
+      <figure class="review" data-reveal style="--delay:.24s">
+        <p class="review__stars" aria-label="5 из 5">★★★★★</p>
+        <blockquote class="review__text">Брала кашпо в&nbsp;подарок маме. Пришло в&nbsp;крафтовой коробке с&nbsp;открыткой&nbsp;— даже жалко было развязывать.</blockquote>
+        <figcaption class="review__author"><b>Анна</b><span>кашпо «Полдень» · 18 февраля</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
 
 <!-- ============================== 8. ВОПРОСЫ ============================== -->
-<section class="faq section" id="faq">
+<section class="faq section section--ruled" id="faq">
   <div class="container faq__grid">
     <div>
-      <h2 class="h2" data-reveal>Частые<br>вопросы</h2>
+      <h2 class="h1" data-reveal>Частые вопросы</h2>
       <p class="lead faq__lead" data-reveal>Не&nbsp;нашли ответ? Напишите в&nbsp;<a class="link-arrow" href="#contact">Telegram</a> — ответим за&nbsp;час.</p>
     </div>
     <div class="faq__list" id="faq-list">
@@ -345,10 +356,10 @@
 </section>
 
 <!-- ============================== 9. ФОРМА И КОНТАКТЫ ============================== -->
-<section class="contact section" id="contact">
+<section class="contact section section--ruled" id="contact">
   <div class="container contact__grid">
     <div class="contact__info">
-      <h2 class="h1" data-reveal>Напишите —<br>ответим<br>за&nbsp;час.</h2>
+      <h2 class="h1" data-reveal>Напишите — ответим за&nbsp;час</h2>
       <dl class="contact__list" data-reveal>
         <div><dt class="eyebrow">Телефон</dt><dd><a href="tel:+79991204567">+7 (999) 120-45-67</a></dd></div>
         <div><dt class="eyebrow">Почта</dt><dd><a href="mailto:hello@krepkiy-uzel.ru">hello@krepkiy-uzel.ru</a></dd></div>

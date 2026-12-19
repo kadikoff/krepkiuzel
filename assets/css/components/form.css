@@ -13,7 +13,7 @@
   font-size: 17px;
   transition: border-color .3s;
 }
-.field__input::placeholder { color: var(--c-ink-mute); }
+.field__input::placeholder { color: #A39E96; }   /* подсказка в поле — единственный бледный текст */
 .field__input:focus { outline: none; border-color: var(--c-ink); }
 textarea.field__input { min-height: 96px; }
 

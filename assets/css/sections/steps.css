@@ -1,14 +1,31 @@
 /* ==========================================================================
-   8. Как заказать: четыре шага под тонкой линией
+   Как заказать: заголовок слева, шаги — строками справа
+   (так же устроены «Вопросы», чтобы текстовые блоки читались одинаково)
    ========================================================================== */
-.steps__list {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--gap);
-}
-.step { display: grid; align-content: start; gap: 12px; padding-top: 18px; border-top: 1px solid var(--c-ink); font-size: 14px; }
-.step__title { font-family: var(--f-serif); font-weight: 400; font-size: clamp(26px, 2.2vw, 34px); line-height: 1.05; letter-spacing: -.01em; }
-.step p { max-width: 30ch; }
+.steps__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--gap); align-items: start; }
+.steps__head { grid-column: 1 / 3; display: grid; gap: 24px; justify-items: start; }
+.steps__head .lead { max-width: 34ch; }
+.steps__list { grid-column: 3 / 5; list-style: none; border-bottom: 1px solid var(--c-line); }
 
-@media (max-width: 1000px) { .steps__list { grid-template-columns: repeat(2, 1fr); row-gap: 48px; } }
-@media (max-width: 560px)  { .steps__list { grid-template-columns: 1fr; row-gap: 36px; } }
+/* строка шага: название в третьей колонке, текст — в четвёртой */
+.step {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: var(--gap);
+  align-items: baseline;
+  padding: 24px 0;
+  border-top: 1px solid var(--c-line);
+}
+.step__title { font-family: var(--f-sans); font-size: 18px; font-weight: 500; line-height: 1.3; letter-spacing: 0; }   /* как подписи карточек */
+.step p { font-size: 16px; line-height: 1.6; color: var(--c-ink-soft); }   /* как .lead */
+
+@media (max-width: 900px) {
+  .steps__grid { grid-template-columns: 1fr; row-gap: 32px; }
+  .steps__head, .steps__list { grid-column: 1 / -1; }
+}
+@media (max-width: 560px) {
+  .step { grid-template-columns: 1fr; row-gap: 8px; }
+}
+
+/* Первая строка списка стоит сразу под линией раздела — вровень с заголовком слева */
+.step:first-child { border-top: 0; padding-top: 0; }

@@ -1,0 +1,72 @@
+/* ==========================================================================
+   Шкала мелкого шрифта (Golos Text) — одна на весь сайт, по образцу Ferm Living
+   (замерено на fermliving.com: 14/500, 14/400 с интервалом 20 px, 13/400,
+   11 px капсом; один цвет текста, без разрядки и без бледных оттенков).
+   Отталкиваемся от карточки товара:
+     название товара  14 px / 500  →  все подзаголовки внутри блоков
+     основной текст   14 px / 400  →  абзацы, ответы, отзывы, подписи к цифрам
+     цена, кнопка     13 px        →  кнопки, ссылки меню и подвала, служебные строки
+     метки            11 px, капс  →  подписи полей и колонок (как «New» у Ferm)
+   Крупными остаются только антиква (заголовки) и цифры.
+   Файл подключается последним и перекрывает размеры в секциях.
+   ========================================================================== */
+:root {
+  --t-sub: 500 14px/1.4 var(--f-sans);
+  --t-text: 400 14px/1.43 var(--f-sans);   /* 14 / 20 px, как у Ferm */
+  --t-small: 400 13px/1.45 var(--f-sans);
+}
+body { font-size: 14px; }
+
+/* подзаголовки — как название товара */
+.step__title,
+.faq__item summary,
+.contact__list dd,
+.materials__facts dd,
+.review__author b,
+.workshop__author,
+.contact__success .h3 { font: var(--t-sub); letter-spacing: 0; color: var(--c-ink); }
+
+/* основной текст */
+.lead,
+.hero__sub,
+.materials__text,
+.step p,
+.faq__body p,
+.craft__note,
+.review__text,
+.facts li span,
+.workshop__quote { font: var(--t-text); letter-spacing: 0; }
+.review__text, .workshop__quote { color: var(--c-ink); }
+.lead .link-arrow { font: inherit; }
+
+/* меню в шапке — 14 px, без разрядки (как «Shop · Inspiration» у Ferm) */
+.nav, .header__actions { font-size: 14px; letter-spacing: normal; }
+
+/* мелкое — как цена и кнопка в карточке */
+.btn,
+.pill,
+.header__actions .btn,
+.footer__cols a,
+.craft__addr,
+.review__author span,
+.reviews__score span,
+.small,
+.checkbox, .footer__bottom { font-size: 13px; }
+.craft__addr, .review__author span, .reviews__score span, .small, .checkbox, .footer__bottom, .footer__cols a { line-height: 1.4; }
+
+/* метки — 11 px капсом, обычной жирности, без разрядки */
+.eyebrow,
+.field__label,
+.materials__facts dt { font-size: 11px; letter-spacing: normal; text-transform: uppercase; font-weight: 400; color: var(--c-ink); }
+.review__stars { font-size: 11px; }
+
+/* весь мелкий текст — одного цвета */
+.lead, .small, .checkbox, .footer__bottom, .step p, .faq__body p, .craft__note, .materials__text { color: var(--c-ink); }
+
+/* цифры — один размер */
+.facts__num,
+.reviews__score b { font-size: 32px; font-weight: 400; line-height: 1.1; letter-spacing: -.01em; }
+
+/* звёзды в отзывах: закрашенные — золотые, пустая — светлая линия */
+.review__stars { color: #C9A24A; }
+.review__stars .muted { color: var(--c-line); }

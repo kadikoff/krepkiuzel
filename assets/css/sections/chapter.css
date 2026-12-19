@@ -24,7 +24,7 @@
   /* без внутренних отступов: текст начинается ровно на линии колонки */
 }
 /* Заголовок и текст — как можно длиннее строкой, во всю ширину колонки */
-.chapter__title { max-width: none; font-size: clamp(2.2rem, 3.6vw, 4rem); }
+.chapter__title { max-width: none; }
 .chapter__text .lead { max-width: none; }
 .chapter__text .btn { margin-top: 8px; min-height: 40px; }   /* как стрелки ‹ › у ряда */
 

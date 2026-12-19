@@ -9,6 +9,15 @@
 }
 
 .section { padding-block: 0 var(--block); }   /* сверху отступ даёт предыдущий блок */
+/* Текстовые блоки отделены тонкой линией во всю ширину: сразу видно,
+   где кончается один раздел и начинается следующий */
+.section--ruled::before {
+  content: "";
+  display: block;
+  height: 1px;
+  margin: 0 var(--gutter) 24px;
+  background: var(--c-ink);
+}
 .section--tight { padding-block: calc(var(--section) * .6); }
 
 /* Общая сетка страницы: 4 колонки с тем же промежутком, что у карточек.

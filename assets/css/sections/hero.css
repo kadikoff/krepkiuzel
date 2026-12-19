@@ -51,7 +51,7 @@
   letter-spacing: -.025em;
   margin-left: -.04em;      /* оптически выравниваем «К» по линии сетки */
 }
-.hero__sub { white-space: nowrap; margin-top: var(--gutter); font-size: clamp(15px, 1.1vw, 17px); line-height: 1.35; color: rgb(255 255 255 / .9); }
+.hero__sub { white-space: nowrap; margin-top: var(--gutter); font-size: clamp(15px, 1.1vw, 17px); line-height: 1.35; color: #fff; }
 .hero__btn { margin-top: var(--gutter); }
 /* Все расстояния одинаковые = поле по краю (24 px на ПК, 16 px на телефоне):
    край → текст, заголовок → подпись, подпись → кнопка, кнопка → низ фото */

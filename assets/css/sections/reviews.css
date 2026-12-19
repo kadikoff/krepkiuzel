@@ -1,23 +1,15 @@
 /* ==========================================================================
-   9. Отзывы: три колонки под тонкой линией, на телефоне — лента
+   Отзывы: оценка рядом с заголовком, 4 отзыва в ряд, на телефоне — лента
    ========================================================================== */
-.reviews__score { display: flex; align-items: center; gap: 16px; font-size: 13px; }
-.reviews__score b { font-family: var(--f-serif); font-weight: 400; font-size: clamp(64px, 6vw, 88px); line-height: .8; letter-spacing: -.03em; }
+.reviews__score { display: flex; align-items: flex-end; gap: 16px; font-size: 13px; line-height: 1.5; }
+.reviews__score b { font-family: var(--f-sans); font-size: 40px; font-weight: 400; line-height: 1; letter-spacing: -.02em; }
 
-/* 4 колонки, как у товаров: в первой — оценка, в трёх других — отзывы */
+/* 4 отзыва в 4 колонки — как товары. Без линий: это «голоса», а не пункты списка */
 .reviews__list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
-.reviews__score { flex-direction: column; align-items: flex-start; padding-top: 18px; border-top: 1px solid var(--c-ink); }
-
-.review {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  padding-top: 18px;
-  border-top: 1px solid var(--c-ink);
-}
+.review { display: flex; flex-direction: column; gap: 20px; }
 .review__stars { font-size: 12px; letter-spacing: .14em; }
-.review__text { flex: 1; font-family: var(--f-serif); font-size: clamp(22px, 1.9vw, 28px); line-height: 1.2; letter-spacing: -.01em; }
-.review__author { display: grid; gap: 2px; font-size: 13px; }
+.review__text { flex: 1; font-family: var(--f-sans); font-size: 18px; font-weight: 400; line-height: 1.5; letter-spacing: 0; }
+.review__author { display: grid; gap: 2px; font-size: 13px; padding-top: 14px; border-top: 1px solid var(--c-line); }
 
 @media (max-width: 900px) {
   .reviews__list {

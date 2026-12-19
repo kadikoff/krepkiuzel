@@ -32,9 +32,9 @@
 .product__badge {
   padding: 5px 8px 4px;
   background: var(--c-bg);
-  font-size: 10px;
-  font-weight: 500;
-  letter-spacing: .08em;
+  font-size: 11px;          /* как все метки на сайте: 11 px капсом, без разрядки */
+  font-weight: 400;
+  letter-spacing: normal;
   line-height: 1;
   text-transform: uppercase;
 }
@@ -47,7 +47,7 @@
   gap: 3px;
   padding: 14px 0;   /* фото → название = цена → кнопка */
 }
-.product__title { font-size: 14px; font-weight: 500; line-height: 1.35; }
+.product__title { font: var(--t-sub); }   /* 14 px / 500 / 1.4 — как все подзаголовки */
 .product__price { font-size: 13px; line-height: 1.35; }
 
 .product__btn { min-height: 44px; font-size: 13px; }
