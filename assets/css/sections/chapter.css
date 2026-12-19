@@ -24,7 +24,7 @@
   /* без внутренних отступов: текст начинается ровно на линии колонки */
 }
 .chapter__title { max-width: 11ch; }
-.chapter__text .btn { margin-top: 8px; }
+.chapter__text .btn { margin-top: 8px; min-height: 40px; }   /* как стрелки ‹ › у ряда */
 
 .chapter__media {
   aspect-ratio: 3 / 4;
@@ -48,4 +48,17 @@
   .chapter__media,
   .chapter--reverse .chapter__media { order: -1; aspect-ratio: 4 / 5; }
   .chapter__text { position: static; gap: 18px; }
+
+  /* На телефоне стрелки ряда поднимаются на одну линию с кнопкой «Смотреть все»:
+     шапку ряда (высотой с кнопку) тянем вверх на высоту кнопки + отступ до ряда */
+  .chapter { --btn-h: 40px; --to-rail: 32px; }
+  .chapter__split { margin-bottom: var(--to-rail); }
+  .chapter .rail__head {
+    height: var(--btn-h);
+    align-items: center;
+    margin-top: calc(-1 * (var(--btn-h) + var(--to-rail)));
+    margin-bottom: var(--to-rail);
+    pointer-events: none;            /* чтобы не перекрывать кнопку слева */
+  }
+  .chapter .rail__nav { pointer-events: auto; }
 }
