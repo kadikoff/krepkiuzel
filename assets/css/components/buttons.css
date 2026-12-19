@@ -82,3 +82,34 @@
   background: var(--sw);
   box-shadow: 0 0 0 1px rgba(0, 0, 0, .12);
 }
+
+/* Сплошная линия под ссылкой при наведении: меню в шапке, контакты, подвал.
+   Всё движется слева направо:
+   наводим — линия «прошивается» слева направо (::after);
+   убираем курсор — линия уходит тоже вправо: стирается с левого края (::before).
+   ::before незаметно встаёт на место ::after, когда тот дорисовался */
+.nav a, .contact__list a, .footer__cols a { position: relative; }
+.nav a::before, .contact__list a::before, .footer__cols a::before,
+.nav a::after, .contact__list a::after, .footer__cols a::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 1px;
+  background: currentColor;   /* сплошная линия */
+  pointer-events: none;
+}
+/* появление: срезано справа → целиком; при уходе курсора сразу прячется */
+.nav a::after, .contact__list a::after, .footer__cols a::after { clip-path: inset(0 100% 0 0); }
+.nav a:hover::after, .contact__list a:hover::after, .footer__cols a:hover::after {
+  clip-path: inset(0);
+  transition: clip-path .5s var(--ease);
+}
+/* уход: целиком → срезано слева (уезжает вправо) */
+.nav a::before, .contact__list a::before, .footer__cols a::before {
+  clip-path: inset(0 0 0 100%);
+  transition: clip-path .5s var(--ease);
+}
+.nav a:hover::before, .contact__list a:hover::before, .footer__cols a:hover::before {
+  clip-path: inset(0);
+  transition: clip-path 0s .5s;   /* подменяет ::after, когда тот дорисовался */
+}

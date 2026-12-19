@@ -2,7 +2,7 @@
    6. Материалы: крупное фото слева, справа «залипающий» текст,
    переключатели материала и три факта
    ========================================================================== */
-.materials { padding-bottom: var(--section); }
+.materials { padding-bottom: var(--block); }
 
 .materials__split {
   display: grid;
@@ -23,7 +23,7 @@
   gap: 24px;
 }
 .materials__pills { margin-top: 8px; }
-.materials__text { min-height: 4.8em; max-width: 46ch; transition: opacity .3s; }
+.materials__text { min-height: 4.8em; transition: opacity .3s; }
 .materials__text.is-changing { opacity: 0; }
 
 .materials__facts {
@@ -43,3 +43,7 @@
   .materials__text-col { position: static; gap: 18px; }
   .materials__facts dd { font-size: 18px; }
 }
+
+/* как в главах: строки во всю ширину колонки */
+.materials__title { font-size: clamp(2.2rem, 3.6vw, 4rem); }
+.materials__text-col .lead { max-width: none; }

@@ -3,6 +3,7 @@
    Колонок видно --cols (дробное число = последняя карточка выглядывает,
    подсказывая, что ряд листается). Логика стрелок — js/modules/rail.js
    ========================================================================== */
+:root { --head-gap: clamp(16px, 2vw, 24px); }   /* стрелки ‹ › → карточки */
 .rail { padding-inline: var(--gutter); }
 
 .rail__head {
@@ -10,7 +11,7 @@
   justify-content: space-between;
   align-items: flex-end;
   gap: 16px;
-  margin-bottom: clamp(16px, 2vw, 24px);
+  margin-bottom: var(--head-gap);
 }
 .rail__heading {
   font-family: var(--f-serif);

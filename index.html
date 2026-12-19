@@ -82,14 +82,13 @@
   </div>
 </section>
 
-<!-- ============================== КАТАЛОГ: белый фон, плавный переход сверху и снизу ============================== -->
+<!-- ============================== КАТАЛОГ: категории и главы с товарами ============================== -->
 <div class="catalog">
 
 <!-- ============================== 2. КАТЕГОРИИ ============================== -->
-<section class="cats" id="catalog">
+<section class="cats" id="catalog" aria-label="Категории">
   <div class="rail" data-rail>
     <div class="rail__head">
-      <h2 class="rail__heading">Сейчас в&nbsp;мастерской</h2>
       <div class="rail__nav">
         <button class="arrow-btn arrow-btn--prev" type="button" data-rail-prev aria-label="Назад"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
         <button class="arrow-btn" type="button" data-rail-next aria-label="Вперёд"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
@@ -126,7 +125,6 @@
 <section class="chapter" id="bags">
   <div class="chapter__split">
     <div class="chapter__text">
-      <p class="eyebrow">Сумки</p>
       <h2 class="h1 chapter__title">Сумки на&nbsp;каждый&nbsp;день</h2>
       <p class="lead">Плотное плетение и&nbsp;ручки, прошитые в&nbsp;три строчки. Выдерживают до&nbsp;12&nbsp;кг&nbsp;— и&nbsp;рынок, и&nbsp;пляж, и&nbsp;город.</p>
       <a class="btn" href="#bags-rail">Смотреть все</a>
@@ -153,7 +151,6 @@
 <section class="chapter chapter--reverse" id="baskets">
   <div class="chapter__split">
     <div class="chapter__text">
-      <p class="eyebrow">Корзины</p>
       <h2 class="h1 chapter__title">Корзины для&nbsp;порядка</h2>
       <p class="lead">Мягкий хлопковый шнур держит форму и&nbsp;не&nbsp;боится стирки: корзину можно постирать в&nbsp;машинке на&nbsp;30°.</p>
       <a class="btn" href="#baskets-rail">Смотреть все</a>
@@ -180,7 +177,6 @@
 <section class="chapter" id="home">
   <div class="chapter__split">
     <div class="chapter__text">
-      <p class="eyebrow">Для дома</p>
       <h2 class="h1 chapter__title">Тепло для&nbsp;дома — и&nbsp;для&nbsp;кошки</h2>
       <p class="lead">Салфетки, подставки, кашпо и&nbsp;пуфы. А&nbsp;ещё корзины для игрушек и&nbsp;лежанки, в&nbsp;которых кошки спят часами.</p>
       <a class="btn" href="#home-rail">Смотреть все</a>
@@ -205,26 +201,13 @@
 
 </div><!-- /.catalog -->
 
-<!-- ============================== 4. ПОДАРОК ============================== -->
-<section class="gift" id="gift">
-  <div class="ph has-img gift__bg" data-parallax><img class="ph-img" src="assets/img/gift/bg.webp" alt="" loading="lazy"></div>
-  <div class="container gift__inner">
-    <h2 class="h1 gift__title" data-reveal>Подарок, который хочется развязать</h2>
-    <div class="gift__aside" data-reveal style="--delay:.15s">
-      <p>Каждую вещь упаковываем в&nbsp;крафтовую коробку и&nbsp;завязываем фирменным узлом. Положим открытку с&nbsp;вашим текстом&nbsp;— подписываем от&nbsp;руки.</p>
-      <a class="btn btn--light" href="#contact">Собрать подарок</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================== 5. МАТЕРИАЛЫ ============================== -->
+<!-- ============================== 4. МАТЕРИАЛЫ ============================== -->
 <section class="materials" id="materials">
   <div class="materials__split">
     <figure class="materials__media ph has-img" id="material-ph">
       <img class="ph-img" src="assets/img/materials/cotton.webp" alt="Хлопковый шнур крупным планом" loading="lazy">
     </figure>
     <div class="materials__text-col">
-      <p class="eyebrow">Материалы</p>
       <h2 class="h1 materials__title">Из&nbsp;чего мы&nbsp;шьём</h2>
       <p class="lead">Только натуральный шнур и&nbsp;пряжа от&nbsp;проверенных фабрик. Каждую бобину проверяем на&nbsp;прочность, прежде чем пустить в&nbsp;работу.</p>
       <div class="pills materials__pills" id="material-pills" role="tablist" aria-label="Материалы">
@@ -240,7 +223,7 @@
   </div>
 </section>
 
-<!-- ============================== 6. МАСТЕРСКАЯ ============================== -->
+<!-- ============================== 5. МАСТЕРСКАЯ ============================== -->
 <section class="workshop section" id="workshop">
   <div class="container section-head">
     <h2 class="h1 workshop__title" data-reveal>Шнур. Иголка. <span class="inline-ph ph has-img"><img class="ph-img" src="assets/img/inline/pryazha.webp" alt=""></span> Руки.</h2>
@@ -273,7 +256,7 @@
   </div>
 </section>
 
-<!-- ============================== 7. КАК ЗАКАЗАТЬ ============================== -->
+<!-- ============================== 6. КАК ЗАКАЗАТЬ ============================== -->
 <section class="steps section" id="order">
   <div class="container">
     <div class="section-head">
@@ -301,7 +284,7 @@
   </div>
 </section>
 
-<!-- ============================== 8. ОТЗЫВЫ ============================== -->
+<!-- ============================== 7. ОТЗЫВЫ ============================== -->
 <section class="reviews section" id="reviews">
   <div class="container">
     <div class="section-head">
@@ -329,7 +312,7 @@
   </div>
 </section>
 
-<!-- ============================== 9. ВОПРОСЫ ============================== -->
+<!-- ============================== 8. ВОПРОСЫ ============================== -->
 <section class="faq section" id="faq">
   <div class="container faq__grid">
     <div>
@@ -361,7 +344,7 @@
   </div>
 </section>
 
-<!-- ============================== 10. ФОРМА И КОНТАКТЫ ============================== -->
+<!-- ============================== 9. ФОРМА И КОНТАКТЫ ============================== -->
 <section class="contact section" id="contact">
   <div class="container contact__grid">
     <div class="contact__info">

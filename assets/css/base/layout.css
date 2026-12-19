@@ -8,7 +8,7 @@
   padding-inline: var(--gutter);
 }
 
-.section { padding-block: var(--section); }
+.section { padding-block: 0 var(--block); }   /* сверху отступ даёт предыдущий блок */
 .section--tight { padding-block: calc(var(--section) * .6); }
 
 /* Общая сетка страницы: 4 колонки с тем же промежутком, что у карточек.

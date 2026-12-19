@@ -4,7 +4,7 @@
    «залипает» под шапкой, пока фото проезжает мимо. Под главой — ряд товаров.
    .chapter--reverse — фото слева, текст справа (чередуем для ритма)
    ========================================================================== */
-.chapter { padding-bottom: var(--section); }
+.chapter { padding-bottom: var(--block); }
 
 .chapter__split {
   display: grid;
@@ -23,7 +23,9 @@
   gap: 24px;
   /* без внутренних отступов: текст начинается ровно на линии колонки */
 }
-.chapter__title { max-width: 11ch; }
+/* Заголовок и текст — как можно длиннее строкой, во всю ширину колонки */
+.chapter__title { max-width: none; font-size: clamp(2.2rem, 3.6vw, 4rem); }
+.chapter__text .lead { max-width: none; }
 .chapter__text .btn { margin-top: 8px; min-height: 40px; }   /* как стрелки ‹ › у ряда */
 
 .chapter__media {
@@ -61,4 +63,12 @@
     pointer-events: none;            /* чтобы не перекрывать кнопку слева */
   }
   .chapter .rail__nav { pointer-events: auto; }
+}
+
+/* ПК: под главой ровно 4 товара в ряд, без стрелок; от фото до товаров 72 px, как у Ferm */
+@media (min-width: 821px) {
+  .chapter__split { margin-bottom: var(--block); }
+  .chapter .rail__head { display: none; }
+  .chapter .rail__track { --cols: 4; overflow: hidden; }
+  .chapter .rail__track > :nth-child(n + 5) { display: none; }
 }

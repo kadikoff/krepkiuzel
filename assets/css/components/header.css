@@ -49,16 +49,6 @@
 
 .nav { display: flex; gap: clamp(28px, 3vw, 44px); font-size: 13px; letter-spacing: .02em; }
 .nav a { position: relative; padding-block: 6px; }
-.nav a::after {
-  content: "";
-  position: absolute;
-  left: 0; right: 0; bottom: 0;
-  height: 1px;
-  background: var(--stitch) 0 0 / var(--stitch-step) 1px repeat-x;
-  clip-path: inset(0 100% 0 0);
-  transition: clip-path .5s var(--ease);
-}
-.nav a:hover::after { clip-path: inset(0); }
 
 .header__actions { justify-self: end; display: flex; align-items: center; gap: clamp(24px, 2.6vw, 40px); font-size: 13px; letter-spacing: .02em; }
 /* Кнопка в шапке — квадратная, тонкая рамка */

@@ -9,15 +9,14 @@
 
   const escape = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-  // Минималистичная карточка: фото на подложке, метки, название, подпись, цена, кнопка во всю ширину
+  // Минималистичная карточка: фото на подложке, метки, название, цена, кнопка во всю ширину
   const card = (p) => {
     const sold = p.stock[0] === 0;
-    const [kind, ...rest] = p.type.split(' · ');
+    const [kind] = p.type.split(' · ');
     const name = `${kind} «${p.title}»`;
     const badges = sold
       ? ['Тираж закончился']
       : [p.isNew ? 'Новинка' : ''].filter(Boolean);
-    const meta = rest.join(' · ');   // только описание, без количества
 
     return `
       <article class="product${sold ? ' is-sold' : ''}">
@@ -28,7 +27,6 @@
         </div>
         <div class="product__info">
           <h3 class="product__title">${escape(name)}</h3>
-          ${meta ? `<p class="product__meta">${escape(meta)}</p>` : ''}
           <p class="product__price">${formatPrice(p.price)}</p>
         </div>
         <button class="btn btn--block product__btn" type="button" data-want="${escape(name)}">

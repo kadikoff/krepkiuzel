@@ -45,11 +45,10 @@
   display: grid;
   align-content: start;
   gap: 3px;
-  padding: 14px 0 16px;
+  padding: 14px 0;   /* фото → название = цена → кнопка */
 }
 .product__title { font-size: 14px; font-weight: 500; line-height: 1.35; }
-.product__meta { font-size: 12px; line-height: 1.4; color: var(--c-ink-soft); }
-.product__price { margin-top: 4px; font-size: 13px; }
+.product__price { font-size: 13px; line-height: 1.35; }
 
 .product__btn { min-height: 44px; font-size: 13px; }
 

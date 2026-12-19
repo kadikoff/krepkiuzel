@@ -13,7 +13,6 @@
 | materials/braid.webp | docs/photo_shnur/07_tekstury_i_process/09.jpg | https://unsplash.com/photos/a-close-up-of-a-grey-elephant-Nw3jRMNZXkM |
 | materials/jute.webp | docs/photo_shnur/podborka_3_pixabay/01_tekstura_shnur.jpg | https://pixabay.com/photos/ropes-2091467/ |
 | materials/knit.webp | docs/photo_shnur/07_tekstury_i_process/06.jpg | https://unsplash.com/photos/a-close-up-of-a-purple-pillow-with-braiding-tzd2xuonU90 |
-| gift/bg.webp | docs/photo_shnur/podborka_2_pexels/08_dekor_makrame_panno/07.jpg | https://www.pexels.com/photo/15819920/ |
 | chapters/bags.webp | docs/photo_shnur/podborka_2_pexels/05_sumki/05.jpg | https://www.pexels.com/photo/13347119/ |
 | chapters/baskets.webp | docs/photo_shnur/podborka_2_pexels/02_korziny_hranenie/10.jpg | https://www.pexels.com/photo/31390669/ |
 | chapters/home.webp | docs/photo_shnur/podborka_2_pexels/03_kashpo/02.jpg | https://www.pexels.com/photo/6471700/ |
