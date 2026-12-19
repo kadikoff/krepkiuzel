@@ -1,0 +1,33 @@
+/* ==========================================================================
+   Крепкий узел — точка входа стилей.
+   Порядок важен: база → компоненты → секции (сверху вниз по странице).
+   ========================================================================== */
+
+/* База */
+@import url('base/fonts.css');
+@import url('base/tokens.css');
+@import url('base/reset.css');
+@import url('base/typography.css');
+@import url('base/layout.css');
+
+/* Компоненты (переиспользуются в разных секциях) */
+@import url('components/buttons.css');
+@import url('components/placeholder.css');
+@import url('components/knot.css');
+@import url('components/header.css');
+@import url('components/product-card.css');
+@import url('components/rail.css');
+@import url('components/form.css');
+
+/* Секции страницы */
+@import url('sections/hero.css');
+@import url('sections/cats.css');
+@import url('sections/chapter.css');
+@import url('sections/materials.css');
+@import url('sections/gift.css');
+@import url('sections/workshop.css');
+@import url('sections/steps.css');
+@import url('sections/reviews.css');
+@import url('sections/faq.css');
+@import url('sections/contact.css');
+@import url('sections/footer.css');

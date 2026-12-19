@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Кнопки, переключатели, ссылки.
+   Кнопки — квадратные, тонкая сплошная рамка, высота 48 px (как у Ferm Living).
+   Фирменная деталь — «строчка»: пунктир под текстовыми ссылками.
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
+}
+.btn:hover { background: var(--c-ink); border-color: var(--c-ink); color: var(--c-bg); }
+
+.btn--solid { background: var(--c-ink); border-color: var(--c-ink); color: var(--c-bg); }
+.btn--solid:hover { background: transparent; color: var(--c-ink); }
+
+.btn--light { color: #fff; }
+.btn--light:hover { background: #fff; border-color: #fff; color: var(--c-ink); }
+
+/* На всю ширину карточки/формы, текст слева — как «+ Add to Cart» у Ferm */
+.btn--wide { width: 100%; }
+.btn--block { width: 100%; justify-content: flex-start; }
+
+.btn__arrow { width: 16px; height: 16px; transition: transform .35s var(--ease); }
+.btn:hover .btn__arrow { transform: translateX(4px); }
+
+/* Ссылка со стрелкой: подчёркнута «строчкой», при наведении стежки бегут */
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  padding-bottom: 4px;
+  background: var(--stitch) 0 100% / var(--stitch-step) 1px repeat-x;
+}
+.link-arrow:hover { animation: stitch-run .6s linear infinite; }
+@keyframes stitch-run { to { background-position-x: var(--stitch-step); } }
+
+/* Квадратная кнопка-стрелка (листать ряды) */
+.arrow-btn {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--c-ink);
+  transition: background .3s, color .3s, opacity .3s;
+}
+.arrow-btn svg { width: 16px; height: 16px; }
+.arrow-btn--prev svg { transform: scaleX(-1); }
+.arrow-btn:hover { background: var(--c-ink); color: var(--c-bg); }
+.arrow-btn:disabled { opacity: .25; pointer-events: none; }
+
+/* Переключатели (материалы, способ связи): квадратные, как кнопки */
+.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.pill {
+  min-height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--c-line);
+  border-radius: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--c-ink);
+  transition: color .3s, border-color .3s, background .3s;
+}
+.pill:hover { border-color: var(--c-ink); }
+.pill.is-active { border-color: var(--c-ink); background: var(--c-ink); color: var(--c-bg); }
+
+/* Свотчи цвета товара */
+.swatches { display: flex; gap: 6px; }
+.swatch {
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  background: var(--sw);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .12);
+}

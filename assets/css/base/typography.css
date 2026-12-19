@@ -1,0 +1,39 @@
+/* ==========================================================================
+   Типографика: антиква для заголовков, гротеск для текста
+   ========================================================================== */
+body {
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font: 400 var(--fs-body)/1.6 var(--f-sans);
+  font-feature-settings: 'lnum';
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: var(--c-ink); color: var(--c-bg); }
+
+.h-giant,
+.h1, .h2, .h3 {
+  font-family: var(--f-serif);
+  font-weight: 400;
+  letter-spacing: -.02em;
+  line-height: 1.02;
+}
+.h-giant { font-size: var(--fs-giant); line-height: .8; letter-spacing: -.055em; }
+.h1 { font-size: var(--fs-h1); }
+.h2 { font-size: var(--fs-h2); }
+.h3 { font-size: var(--fs-h3); line-height: 1.05; letter-spacing: -.02em; }
+
+.h1 em, .h2 em, .h3 em { font-style: italic; }
+
+.eyebrow {
+  font-size: var(--fs-micro);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--c-ink);
+}
+
+.lead { font-size: 16px; line-height: 1.6; color: var(--c-ink-soft); max-width: 40ch; }
+.small { font-size: var(--fs-small); color: var(--c-ink-soft); }
+.muted { color: var(--c-ink-mute); }
+.nowrap { white-space: nowrap; }

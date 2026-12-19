@@ -1,0 +1,51 @@
+/* ==========================================================================
+   3. Главы каталога (Сумки, Корзины, Для дома).
+   Экран делится пополам: крупное фото и колонка текста, которая
+   «залипает» под шапкой, пока фото проезжает мимо. Под главой — ряд товаров.
+   .chapter--reverse — фото слева, текст справа (чередуем для ритма)
+   ========================================================================== */
+.chapter { padding-bottom: var(--section); }
+
+.chapter__split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap);
+  padding-inline: var(--gutter);
+  margin-bottom: clamp(48px, 6vw, 96px);
+}
+
+.chapter__text {
+  position: sticky;
+  top: calc(var(--header-h) + clamp(24px, 4vw, 64px));
+  align-self: start;
+  display: grid;
+  justify-items: start;
+  gap: 24px;
+  /* без внутренних отступов: текст начинается ровно на линии колонки */
+}
+.chapter__title { max-width: 11ch; }
+.chapter__text .btn { margin-top: 8px; }
+
+.chapter__media {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--c-paper);
+}
+.chapter__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.chapter--reverse .chapter__media { order: -1; }
+
+/* Фото медленно «наезжает», когда глава появляется на экране */
+.js .chapter__media img { transform: scale(1.08); transition: transform 1.8s var(--ease); }
+.js .chapter__media.is-visible img { transform: none; }
+
+@media (max-width: 820px) {
+  .chapter__split { grid-template-columns: 1fr; gap: 28px; }
+  .chapter__media,
+  .chapter--reverse .chapter__media { order: -1; aspect-ratio: 4 / 5; }
+  .chapter__text { position: static; gap: 18px; }
+}

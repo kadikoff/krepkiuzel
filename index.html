@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Крепкий узел — лимитированные вещи ручной работы</title>
+  <meta name="description" content="Сумки, корзины и кашпо из хлопкового шнура и джута. Шьём руками в Москве, каждая модель — тиражом до 10 штук.">
+  <meta name="theme-color" content="#F8F6F1">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Иконки: один раз, дальше через <use href="#i-..."> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M1 8h13M9.5 3.5 14 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" fill="none" stroke="currentColor" stroke-width="1.2"/></symbol>
+  <symbol id="i-knot" viewBox="0 0 160 120"><path d="M6 74C32 74 46 40 74 40c26 0 30 40 6 43-24 3-27-31-2-36 22-4 40 14 76 6" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.9 4.6 18.7 19.7c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.4l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 3.1c.9-.3 1.6.2 1.4 1.5Z"/></symbol>
+  <symbol id="i-vk" viewBox="0 0 24 24"><path fill="currentColor" d="M12.8 18c-6 0-9.4-4.1-9.6-11h3c.1 5 2.3 7.2 4.1 7.6V7h2.8v4.3c1.7-.2 3.6-2.2 4.2-4.3h2.8c-.5 2.7-2.4 4.7-3.8 5.5 1.4.7 3.6 2.4 4.5 5.5h-3.1c-.7-2.1-2.3-3.7-4.6-3.9V18h-.3Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5a9.4 9.4 0 0 0-8.1 14.2L2.6 21.5l4.9-1.3A9.4 9.4 0 1 0 12 2.5Zm0 17.1c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3a7.7 7.7 0 1 1 6.7 3.6Zm4.3-5.8c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.3 6.3 0 0 1-3.1-2.7c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3c-.2.2-.8.8-.8 2s.9 2.3 1 2.5c.1.2 1.7 2.7 4.2 3.7 1.6.6 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3Z"/></symbol>
+</svg>
+
+<!-- ============================== ШАПКА ============================== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="Крепкий узел — на главную">
+      <svg class="logo__mark" aria-hidden="true"><use href="#i-knot"/></svg>
+      Крепкий узел
+    </a>
+
+    <nav class="nav" aria-label="Основное меню">
+      <a href="#catalog">Каталог</a>
+      <a href="#materials">Материалы</a>
+      <a href="#workshop">Мастерская</a>
+      <a href="#order">Как заказать</a>
+      <a href="#reviews">Отзывы</a>
+    </nav>
+
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+79991204567">+7 (999) 120-45-67</a>
+      <a class="btn" href="#contact">Заказать</a>
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <nav aria-label="Мобильное меню">
+    <a href="#catalog">Каталог</a>
+    <a href="#materials">Материалы</a>
+    <a href="#workshop">Мастерская</a>
+    <a href="#order">Как заказать</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a href="tel:+79991204567">+7 (999) 120-45-67</a>
+    <a class="btn btn--solid" href="#contact">Написать нам</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ============================== 1. ПЕРВЫЙ ЭКРАН ============================== -->
+<section class="hero" id="top">
+  <!-- Фото на весь экран, как у Ferm Living; текст лежит поверх, внизу слева -->
+  <img class="hero__bg" src="assets/img/hero/photo-2400.webp"
+       srcset="assets/img/hero/photo-1200.webp 1200w, assets/img/hero/photo-2400.webp 2400w" sizes="100vw"
+       alt="Старая швейная машинка Singer на деревянном столе в мастерской" width="2400" height="1600" fetchpriority="high">
+
+  <div class="hero__content">
+    <div class="hero__main">
+      <h1 class="hero__title">Крепкий узел</h1>
+      <p class="hero__sub">Сумки, корзины и&nbsp;вещи для дома из&nbsp;хлопкового шнура и&nbsp;джута</p>
+      <a class="btn btn--light hero__btn" href="#catalog">Смотреть коллекцию</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== КАТАЛОГ: белый фон, плавный переход сверху и снизу ============================== -->
+<div class="catalog">
+
+<!-- ============================== 2. КАТЕГОРИИ ============================== -->
+<section class="cats" id="catalog">
+  <div class="rail" data-rail>
+    <div class="rail__head">
+      <h2 class="rail__heading">Сейчас в&nbsp;мастерской</h2>
+      <div class="rail__nav">
+        <button class="arrow-btn arrow-btn--prev" type="button" data-rail-prev aria-label="Назад"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="arrow-btn" type="button" data-rail-next aria-label="Вперёд"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="rail__track cats__track" data-rail-track>
+      <a class="cat-card" href="#bags">
+        <span class="cat-card__media"><img src="assets/img/cats/bags.webp" alt="Сумка из шнура с цветами на балконе" width="800" height="1067" loading="lazy"></span>
+        <span class="cat-card__title">Сумки</span>
+      </a>
+      <a class="cat-card" href="#baskets">
+        <span class="cat-card__media"><img src="assets/img/cats/baskets.webp" alt="Плетёные корзины у окна" width="800" height="1067" loading="lazy"></span>
+        <span class="cat-card__title">Корзины</span>
+      </a>
+      <a class="cat-card" href="#home">
+        <span class="cat-card__media"><img src="assets/img/cats/home.webp" alt="Розы в вазе и чашка на подставке" width="800" height="1067" loading="lazy"></span>
+        <span class="cat-card__title">Для дома</span>
+      </a>
+      <a class="cat-card" href="#home">
+        <span class="cat-card__media"><img src="assets/img/cats/kids.webp" alt="Детская с корзиной для игрушек" width="800" height="1067" loading="lazy"></span>
+        <span class="cat-card__title">Детская</span>
+      </a>
+      <a class="cat-card" href="#home">
+        <span class="cat-card__media"><img src="assets/img/cats/pets.webp" alt="Котёнок в мягкой лежанке" width="800" height="1067" loading="lazy"></span>
+        <span class="cat-card__title">Для питомцев</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. ГЛАВЫ КАТАЛОГА ==============================
+     Большое фото + заголовок, который «залипает» при прокрутке, под ними — ряд товаров -->
+<!-- ------------------------------ Глава 01: Сумки ------------------------------ -->
+<section class="chapter" id="bags">
+  <div class="chapter__split">
+    <div class="chapter__text">
+      <p class="eyebrow">Сумки</p>
+      <h2 class="h1 chapter__title">Сумки на&nbsp;каждый&nbsp;день</h2>
+      <p class="lead">Плотное плетение и&nbsp;ручки, прошитые в&nbsp;три строчки. Выдерживают до&nbsp;12&nbsp;кг&nbsp;— и&nbsp;рынок, и&nbsp;пляж, и&nbsp;город.</p>
+      <a class="btn" href="#bags-rail">Смотреть все</a>
+    </div>
+    <figure class="chapter__media" data-reveal>
+      <img src="assets/img/chapters/bags.webp" alt="Девушка держит белую сумку из шнура с букетом" width="1400" height="1867" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="rail" id="bags-rail" data-rail>
+    <div class="rail__head">
+      <p class="rail__title">Цены за&nbsp;штуку</p>
+      <div class="rail__nav">
+        <button class="arrow-btn arrow-btn--prev" type="button" data-rail-prev aria-label="Назад"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="arrow-btn" type="button" data-rail-next aria-label="Вперёд"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="rail__track" data-rail-track data-products="bags" aria-live="polite">
+      <!-- карточки рисует js/modules/products.js из js/data/products.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------ Глава 02: Корзины ------------------------------ -->
+<section class="chapter chapter--reverse" id="baskets">
+  <div class="chapter__split">
+    <div class="chapter__text">
+      <p class="eyebrow">Корзины</p>
+      <h2 class="h1 chapter__title">Корзины для&nbsp;порядка</h2>
+      <p class="lead">Мягкий хлопковый шнур держит форму и&nbsp;не&nbsp;боится стирки: корзину можно постирать в&nbsp;машинке на&nbsp;30°.</p>
+      <a class="btn" href="#baskets-rail">Смотреть все</a>
+    </div>
+    <figure class="chapter__media" data-reveal>
+      <img src="assets/img/chapters/baskets.webp" alt="Корзина с бахромой у светлого окна" width="1400" height="1867" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="rail" id="baskets-rail" data-rail>
+    <div class="rail__head">
+      <p class="rail__title">Цены за&nbsp;штуку</p>
+      <div class="rail__nav">
+        <button class="arrow-btn arrow-btn--prev" type="button" data-rail-prev aria-label="Назад"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="arrow-btn" type="button" data-rail-next aria-label="Вперёд"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="rail__track" data-rail-track data-products="baskets" aria-live="polite">
+      <!-- карточки рисует js/modules/products.js из js/data/products.js -->
+    </div>
+  </div>
+</section>
+
+<!-- ------------------------------ Глава 03: Для дома ------------------------------ -->
+<section class="chapter" id="home">
+  <div class="chapter__split">
+    <div class="chapter__text">
+      <p class="eyebrow">Для дома</p>
+      <h2 class="h1 chapter__title">Тепло для&nbsp;дома — и&nbsp;для&nbsp;кошки</h2>
+      <p class="lead">Салфетки, подставки, кашпо и&nbsp;пуфы. А&nbsp;ещё корзины для игрушек и&nbsp;лежанки, в&nbsp;которых кошки спят часами.</p>
+      <a class="btn" href="#home-rail">Смотреть все</a>
+    </div>
+    <figure class="chapter__media" data-reveal>
+      <img src="assets/img/chapters/home.webp" alt="Подвесное кашпо из шнура с суккулентами и тенью на стене" width="1400" height="1867" loading="lazy">
+    </figure>
+  </div>
+
+  <div class="rail" id="home-rail" data-rail>
+    <div class="rail__head">
+      <p class="rail__title">Цены за&nbsp;штуку</p>
+      <div class="rail__nav">
+        <button class="arrow-btn arrow-btn--prev" type="button" data-rail-prev aria-label="Назад"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        <button class="arrow-btn" type="button" data-rail-next aria-label="Вперёд"><svg aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </div>
+    </div>
+    <div class="rail__track" data-rail-track data-products="home" aria-live="polite">
+      <!-- карточки рисует js/modules/products.js из js/data/products.js -->
+    </div>
+  </div>
+</section>
+
+</div><!-- /.catalog -->
+
+<!-- ============================== 4. ПОДАРОК ============================== -->
+<section class="gift" id="gift">
+  <div class="ph has-img gift__bg" data-parallax><img class="ph-img" src="assets/img/gift/bg.webp" alt="" loading="lazy"></div>
+  <div class="container gift__inner">
+    <h2 class="h1 gift__title" data-reveal>Подарок, который хочется развязать</h2>
+    <div class="gift__aside" data-reveal style="--delay:.15s">
+      <p>Каждую вещь упаковываем в&nbsp;крафтовую коробку и&nbsp;завязываем фирменным узлом. Положим открытку с&nbsp;вашим текстом&nbsp;— подписываем от&nbsp;руки.</p>
+      <a class="btn btn--light" href="#contact">Собрать подарок</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. МАТЕРИАЛЫ ============================== -->
+<section class="materials" id="materials">
+  <div class="materials__split">
+    <figure class="materials__media ph has-img" id="material-ph">
+      <img class="ph-img" src="assets/img/materials/cotton.webp" alt="Хлопковый шнур крупным планом" loading="lazy">
+    </figure>
+    <div class="materials__text-col">
+      <p class="eyebrow">Материалы</p>
+      <h2 class="h1 materials__title">Из&nbsp;чего мы&nbsp;шьём</h2>
+      <p class="lead">Только натуральный шнур и&nbsp;пряжа от&nbsp;проверенных фабрик. Каждую бобину проверяем на&nbsp;прочность, прежде чем пустить в&nbsp;работу.</p>
+      <div class="pills materials__pills" id="material-pills" role="tablist" aria-label="Материалы">
+        <!-- переключатели рисует js/modules/materials.js -->
+      </div>
+      <p class="materials__text" id="material-text" aria-live="polite"></p>
+      <dl class="materials__facts" id="material-facts">
+        <div><dt>Откуда</dt><dd data-key="origin">Иваново</dd></div>
+        <div><dt>Толщина</dt><dd data-key="density">5 мм, кручёный</dd></div>
+        <div><dt>Уход</dt><dd data-key="care">30°, в мешке</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 6. МАСТЕРСКАЯ ============================== -->
+<section class="workshop section" id="workshop">
+  <div class="container section-head">
+    <h2 class="h1 workshop__title" data-reveal>Шнур. Иголка. <span class="inline-ph ph has-img"><img class="ph-img" src="assets/img/inline/pryazha.webp" alt=""></span> Руки.</h2>
+    <p class="lead" data-reveal>Мастерская на&nbsp;Ткацкой улице: здесь сматываем, шьём, примеряем и&nbsp;упаковываем. Приходите посмотреть&nbsp;— по&nbsp;субботам открыты для гостей.</p>
+  </div>
+
+  <div class="rail" data-rail>
+    <div class="rail__track workshop__track" data-rail-track>
+      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/1.webp" alt="Руки держат бобины шнура" width="900" height="1200" loading="lazy"></span><figcaption>Подбираем шнур</figcaption></figure>
+      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/2.webp" alt="Моток шнура, ножницы и сантиметр" width="900" height="1200" loading="lazy"></span><figcaption>Меряем и&nbsp;кроим</figcaption></figure>
+      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/3.webp" alt="Стопка готовых корзин" width="900" height="1200" loading="lazy"></span><figcaption>Шьём виток за&nbsp;витком</figcaption></figure>
+      <figure class="work-card"><span class="work-card__media"><img src="assets/img/workshop/4.webp" alt="Охапка хлопкового шнура" width="900" height="1200" loading="lazy"></span><figcaption>Проверяем каждую вещь</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="workshop__split">
+    <figure class="workshop__master">
+      <img src="assets/img/workshop/master.webp" alt="Светлана за работой" width="1200" height="1600" loading="lazy">
+    </figure>
+    <div class="workshop__about">
+      <blockquote class="h2 workshop__quote">«Я&nbsp;шью так, как шила бы&nbsp;себе: если виток лёг криво&nbsp;— распарываю и&nbsp;переделываю».</blockquote>
+      <p class="workshop__author">Светлана Орлова, основательница мастерской</p>
+      <ul class="facts">
+        <li><b class="facts__num">2019</b><span>открыли мастерскую</span></li>
+        <li><b class="facts__num">1&nbsp;400+</b><span>вещей разъехались по&nbsp;стране</span></li>
+        <li><b class="facts__num">до&nbsp;10</b><span>штук в&nbsp;тираже одной модели</span></li>
+        <li><b class="facts__num">4,9</b><span>средняя оценка покупателей</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 7. КАК ЗАКАЗАТЬ ============================== -->
+<section class="steps section" id="order">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h1" data-reveal>Как заказать</h2>
+      <p class="lead" data-reveal>Без корзины и&nbsp;регистрации: пишете нам&nbsp;— мы&nbsp;всё оформляем сами.</p>
+    </div>
+    <ol class="steps__list">
+      <li class="step" data-reveal>
+        <h3 class="step__title">Выберите вещь</h3>
+        <p>Нажмите «Хочу себе» под&nbsp;карточкой или опишите, что нужно сшить.</p>
+      </li>
+      <li class="step" data-reveal style="--delay:.08s">
+        <h3 class="step__title">Мы&nbsp;напишем</h3>
+        <p>В&nbsp;течение часа в&nbsp;Telegram, WhatsApp или позвоним. Пришлём живые фото и&nbsp;замеры.</p>
+      </li>
+      <li class="step" data-reveal style="--delay:.16s">
+        <h3 class="step__title">Оплата</h3>
+        <p>Готовая вещь&nbsp;— 100% по&nbsp;ссылке. На&nbsp;заказ&nbsp;— 50% предоплата, остальное перед отправкой.</p>
+      </li>
+      <li class="step" data-reveal style="--delay:.24s">
+        <h3 class="step__title">Доставка</h3>
+        <p>СДЭК или Почта по&nbsp;России за&nbsp;2–5 дней. По&nbsp;Москве курьером, самовывоз&nbsp;— бесплатно.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================== 8. ОТЗЫВЫ ============================== -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h1" data-reveal>Что говорят о&nbsp;наших вещах</h2>
+    </div>
+
+    <div class="reviews__list">
+      <p class="reviews__score" data-reveal><b>4,9</b><span>из&nbsp;5 · 128 отзывов<br>в&nbsp;Telegram и&nbsp;на&nbsp;Яндекс Картах</span></p>
+      <figure class="review" data-reveal>
+        <p class="review__stars" aria-label="5 из 5">★★★★★</p>
+        <blockquote class="review__text">Заказывала салфетки под тарелки&nbsp;— всё аккуратно, упаковано в&nbsp;коробку с&nbsp;узлом. Витки ровные, шнур мягкий и&nbsp;не&nbsp;колется.</blockquote>
+        <figcaption class="review__author"><b>Марина</b><span>салфетки «Воскресенье» · 12 марта</span></figcaption>
+      </figure>
+      <figure class="review" data-reveal style="--delay:.08s">
+        <p class="review__stars" aria-label="5 из 5">★★★★★</p>
+        <blockquote class="review__text">Сумка носится каждый день, ручки не&nbsp;тянутся. Светлана подсказала размер, всё сошлось.</blockquote>
+        <figcaption class="review__author"><b>Ольга</b><span>авоська «Узелок» · 3 марта</span></figcaption>
+      </figure>
+      <figure class="review" data-reveal style="--delay:.16s">
+        <p class="review__stars" aria-label="4 из 5">★★★★<span class="muted">★</span></p>
+        <blockquote class="review__text">Корзина для игрушек стоит в&nbsp;детской уже полгода и&nbsp;держит форму. Единственное&nbsp;— ждала доставку на&nbsp;день дольше.</blockquote>
+        <figcaption class="review__author"><b>Ирина</b><span>корзина «Тихий час» · 26 февраля</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 9. ВОПРОСЫ ============================== -->
+<section class="faq section" id="faq">
+  <div class="container faq__grid">
+    <div>
+      <h2 class="h2" data-reveal>Частые<br>вопросы</h2>
+      <p class="lead faq__lead" data-reveal>Не&nbsp;нашли ответ? Напишите в&nbsp;<a class="link-arrow" href="#contact">Telegram</a> — ответим за&nbsp;час.</p>
+    </div>
+    <div class="faq__list" id="faq-list">
+      <details class="faq__item" open>
+        <summary>Почему тираж всего до&nbsp;10 штук?<svg><use href="#i-plus"/></svg></summary>
+        <div class="faq__body"><p>Шнур покупаем небольшими партиями под цвет, и&nbsp;когда он заканчивается — модель уходит из&nbsp;продажи. Так у&nbsp;каждой вещи есть «тираж», а&nbsp;у&nbsp;вас — вещь, которую не&nbsp;встретишь на&nbsp;каждом втором.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Как ухаживать за&nbsp;вещами из&nbsp;шнура?<svg><use href="#i-plus"/></svg></summary>
+        <div class="faq__body"><p>Пыль снимается влажной губкой. Корзины и&nbsp;салфетки можно стирать в&nbsp;машинке при 30° в&nbsp;мешке для белья, без отжима. Сушить расправленными: шнур сам вернёт форму.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Можно сшить в&nbsp;другом размере или цвете?<svg><use href="#i-plus"/></svg></summary>
+        <div class="faq__body"><p>Да. Пришлите размеры или пример — подберём шнур из&nbsp;того, что есть в&nbsp;мастерской. Изделие на&nbsp;заказ занимает 5–10 рабочих дней.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Сколько стоит доставка?<svg><use href="#i-plus"/></svg></summary>
+        <div class="faq__body"><p>По&nbsp;России — по&nbsp;тарифу СДЭК или Почты, обычно 300–500&nbsp;₽. При заказе от&nbsp;7&nbsp;000&nbsp;₽ доставка за&nbsp;наш счёт. Самовывоз из&nbsp;мастерской бесплатно.</p></div>
+      </details>
+      <details class="faq__item">
+        <summary>Можно вернуть, если не&nbsp;подошло?<svg><use href="#i-plus"/></svg></summary>
+        <div class="faq__body"><p>Готовые вещи — в&nbsp;течение 14 дней, если сохранён вид и&nbsp;бирка. Вещи, сшитые по&nbsp;вашим меркам, вернуть нельзя, но&nbsp;мы&nbsp;бесплатно подгоним по&nbsp;размеру.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 10. ФОРМА И КОНТАКТЫ ============================== -->
+<section class="contact section" id="contact">
+  <div class="container contact__grid">
+    <div class="contact__info">
+      <h2 class="h1" data-reveal>Напишите —<br>ответим<br>за&nbsp;час.</h2>
+      <dl class="contact__list" data-reveal>
+        <div><dt class="eyebrow">Телефон</dt><dd><a href="tel:+79991204567">+7 (999) 120-45-67</a></dd></div>
+        <div><dt class="eyebrow">Почта</dt><dd><a href="mailto:hello@krepkiy-uzel.ru">hello@krepkiy-uzel.ru</a></dd></div>
+        <div><dt class="eyebrow">Мастерская</dt><dd>Москва, Ткацкая ул., 17, офис 4</dd></div>
+        <div><dt class="eyebrow">Часы работы</dt><dd>Пн–Сб, 10:00–20:00</dd></div>
+      </dl>
+      <div class="socials" data-reveal>
+        <a href="#" aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
+        <a href="#" aria-label="ВКонтакте"><svg><use href="#i-vk"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      </div>
+    </div>
+
+    <form class="contact__form" id="order-form" novalidate data-reveal>
+      <svg class="knot contact__knot" viewBox="0 0 160 120" aria-hidden="true"><path d="M6 74C32 74 46 40 74 40c26 0 30 40 6 43-24 3-27-31-2-36 22-4 40 14 76 6"/></svg>
+
+      <div class="contact__form-body">
+        <label class="field">
+          <span class="field__label">Как вас зовут</span>
+          <input class="field__input" type="text" name="name" placeholder="Анна" autocomplete="name" required>
+          <span class="field__error"></span>
+        </label>
+        <label class="field">
+          <span class="field__label">Телефон</span>
+          <input class="field__input" type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+          <span class="field__error"></span>
+        </label>
+
+        <fieldset class="field contact__how">
+          <legend class="field__label">Где удобнее ответить</legend>
+          <div class="pills" id="contact-how">
+            <button type="button" class="pill is-active" data-value="Telegram">Telegram</button>
+            <button type="button" class="pill" data-value="WhatsApp">WhatsApp</button>
+            <button type="button" class="pill" data-value="Звонок">Звонок</button>
+          </div>
+          <input type="hidden" name="how" value="Telegram">
+        </fieldset>
+
+        <label class="field">
+          <span class="field__label">Что вас заинтересовало</span>
+          <textarea class="field__input" name="message" id="form-message" rows="3" placeholder="Например: шоппер «Узелок», хочу в подарок"></textarea>
+          <span class="field__error"></span>
+        </label>
+
+        <label class="checkbox">
+          <input type="checkbox" name="agree" checked required>
+          <span>Согласен(-на) на&nbsp;обработку персональных данных</span>
+        </label>
+
+        <button class="btn btn--solid btn--wide" type="submit">Отправить заявку <svg class="btn__arrow"><use href="#i-arrow"/></svg></button>
+      </div>
+
+      <div class="contact__success" aria-live="polite">
+        <p class="h3">Спасибо!<br>Заявка у&nbsp;нас.</p>
+        <p class="small">Напишем в&nbsp;течение часа в&nbsp;рабочее время.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================== ПОДВАЛ ============================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__cols">
+      <div>
+        <p class="eyebrow">Мастерская</p>
+        <a href="#workshop">О&nbsp;нас</a>
+        <a href="#materials">Материалы</a>
+        <a href="#reviews">Отзывы</a>
+      </div>
+      <div>
+        <p class="eyebrow">Покупателям</p>
+        <a href="#order">Как заказать</a>
+        <a href="#faq">Доставка и&nbsp;возврат</a>
+        <a href="#faq">Уход за&nbsp;шнуром</a>
+      </div>
+      <div>
+        <p class="eyebrow">Связь</p>
+        <a href="tel:+79991204567">+7 (999) 120-45-67</a>
+        <a href="mailto:hello@krepkiy-uzel.ru">hello@krepkiy-uzel.ru</a>
+        <a href="#contact">Telegram · ВКонтакте</a>
+      </div>
+    </div>
+  </div>
+  <p class="h-giant footer__giant" data-fit aria-hidden="true">Крепкий узел</p>
+  <div class="container footer__bottom">
+    <span>© 2026 Крепкий узел</span>
+    <span>Демо-проект для портфолио · данные вымышлены</span>
+  </div>
+</footer>
+
+<!-- Данные -->
+<script src="assets/js/data/products.js" defer></script>
+<script src="assets/js/data/materials.js" defer></script>
+<!-- Модули -->
+<script src="assets/js/modules/header.js" defer></script>
+<script src="assets/js/modules/fit-text.js" defer></script>
+<script src="assets/js/modules/products.js" defer></script>
+<script src="assets/js/modules/rail.js" defer></script>
+<script src="assets/js/modules/materials.js" defer></script>
+<script src="assets/js/modules/reveal.js" defer></script>
+<script src="assets/js/modules/parallax.js" defer></script>
+<script src="assets/js/modules/form.js" defer></script>
+<!-- Точка входа -->
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

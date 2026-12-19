@@ -1,0 +1,14 @@
+/* ==========================================================================
+   8. Как заказать: четыре шага под тонкой линией
+   ========================================================================== */
+.steps__list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--gap);
+}
+.step { display: grid; align-content: start; gap: 12px; padding-top: 18px; border-top: 1px solid var(--c-ink); font-size: 14px; }
+.step__title { font-family: var(--f-serif); font-weight: 400; font-size: clamp(26px, 2.2vw, 34px); line-height: 1.05; letter-spacing: -.01em; }
+.step p { max-width: 30ch; }
+
+@media (max-width: 1000px) { .steps__list { grid-template-columns: repeat(2, 1fr); row-gap: 48px; } }
+@media (max-width: 560px)  { .steps__list { grid-template-columns: 1fr; row-gap: 36px; } }
